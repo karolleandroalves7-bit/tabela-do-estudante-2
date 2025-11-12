@@ -1,0 +1,14 @@
+# Solicita as notas dos alunos
+notas = []
+for i in range(1, 4):
+    nota = float(input(f"Digite a nota do aluno {i}: "))
+    notas.append(nota)
+
+# Cabeçalho da tabela
+print(f"{'Aluno':<10}{'Nota':<10}{'Situação':<10}")
+print("-" * 30)
+
+# Verifica situação e imprime tabela
+for i, nota in enumerate(notas, start=1):
+    situacao = "Passou" if nota > 6 else "Reprovou"
+    print(f"{'Aluno '+str(i):<10}{nota:<10}{situacao:<10}")
